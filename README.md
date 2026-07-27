@@ -127,6 +127,3 @@ pip install -r requirements.txt
 
 ---
 
-**Author:** Data Analyst Portfolio Project  
-If this helped you — give the repo a ⭐
-""")
